@@ -1,0 +1,40 @@
+{
+  "raw": 3351,
+  "label_status": {
+    "determined": 3238,
+    "pending_30_day_followup": 90,
+    "review_date_inconsistency": 23
+  },
+  "negative_duration": 23,
+  "verified_price": 0,
+  "incomplete_followup_among_determined": 44,
+  "boundary_among_mature_determined": 29,
+  "eligible": 3165,
+  "embargo_excluded": 323,
+  "splits": {
+    "train": {
+      "n": 2036,
+      "unsold": 566,
+      "start": "2025-03-20",
+      "end": "2026-02-25"
+    },
+    "validation": {
+      "n": 326,
+      "unsold": 123,
+      "start": "2026-03-28",
+      "end": "2026-06-04"
+    },
+    "test": {
+      "n": 480,
+      "unsold": 171,
+      "start": "2026-07-06",
+      "end": "2026-10-02"
+    }
+  },
+  "versions": {
+    "python": "3.13.5",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}
